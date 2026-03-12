@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Desafio Fullstack</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="caixa">
+
+        <div id="telaLogin">
+            <h2>Entrar</h2>
+            <input type="email" id="email" placeholder="Seu E-mail">
+            <input type="password" id="senha" placeholder="Sua Senha">
+            <button onclick="login()">Entrar no Sistema</button>
+            <button onclick="mudarTela('telaCadastro')" style="background: #28a745;">Quero me cadastrar</button>
+        </div>
+
+
+        <div id="telaCadastro" class="escondido">
+            <h2>Criar Conta</h2>
+            <input type="text" id="cadNome" placeholder="Nome Completo">
+            <input type="email" id="cadEmail" placeholder="E-mail">
+            <input type="password" id="cadSenha" placeholder="Senha Forte">
+            <button onclick="cadastrar()">Cadastrar</button>
+            <button onclick="mudarTela('telaLogin')" style="background: #6c757d;">Voltar</button>
+        </div>
+
+
+        <div id="telaTarefas" class="escondido">
+            <h2>Minhas Tarefas</h2>
+            <button onclick="sair()" style="background: #dc3545; margin-bottom: 15px;">Sair da Conta</button>
+
+            <input type="text" id="novaTarefa" placeholder="Título da tarefa">
+            <input type="text" id="legendaTarefa" placeholder="Digite uma legenda">
+            <input type="date" id="prazoTarefa" title="Data Limite">
+            <button onclick="adicionarTarefa()" style="background: #28a745;">Adicionar</button>
+
+            <ul id="listaDeTarefas" style="list-style: none; padding: 0;"></ul>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
